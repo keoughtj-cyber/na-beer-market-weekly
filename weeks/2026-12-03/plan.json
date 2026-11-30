@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "publish_at": "2026-12-03T10:00:00-05:00",
+  "social_at": "2026-12-03T12:00:00-05:00",
+  "theme": "occasion",
+  "theme_label": "Gift 12 Days of NA Beer",
+  "beers": [
+    {
+      "id": 40214,
+      "name": "Rhinegeist Brewery Ghost Pils",
+      "brand": "rhinegeist",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/rhinegeist-brewery-ghost-pils/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/02/rhinegeistbrewingghostpilsnonalcoholicpilsnernabeermarket.jpg",
+      "styles": [
+        "Lagers & Lights",
+        "Pilsner"
+      ],
+      "stock_quantity": 14,
+      "description_excerpt": "Introducing the Rhinegeist Brewery Ghost Pils, a nonalcoholic pilsner that dazzles with its refreshingly vibrant flavor. This brew offers smooth, bready malts complemented by a light and crisp finish, ensuring that even those choosing to skip the alcohol won't miss out on sheer enjoyment. As a year-round release available in convenient cans, Ghost Pils makes for a perfect companion for any occasion. Proudly hailing from Cincinnati, Ohio, this impressive beverage has also earned recognition as a 2025 Great American Beer Festival bronze medal winner, solidifying its status as a must-try."
+    },
+    {
+      "id": 40826,
+      "name": "Bright Barrel Appalachian Golden IPA",
+      "brand": "bright",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/bright-barrel-appalachian-golden-ipa/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/07/brightbarrelappalachiandawnnonalcoholicgoldenipanabeermarket-1.jpg",
+      "styles": [
+        "Golden",
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 308,
+      "description_excerpt": "Experience the refreshing taste of the Bright Barrel Appalachian Golden IPA, a non-alcoholic craft beer that captures the essence of the mountains. This light and easy-drinking IPA is masterfully brewed with Azacca hops, delivering vibrant notes of mango, citrus, and tropical fruit in every sip. Designed for those who appreciate flavor without alcohol, this IPA provides a delightful balance of refreshing tastes that makes it perfect for any occasion. Whether it's a sunny afternoon or a cozy evening by the fire, Bright Barrel Appalachian Golden IPA offers all the richness"
+    },
+    {
+      "id": 40814,
+      "name": "BrewVo Hoppy Camper Colorado IPA",
+      "brand": "brewvo",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/colorado-ipa/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/08/sustainablebeveragetechnologieshoppycampercoloradoipanabeermarket.jpg",
+      "styles": [
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 10,
+      "description_excerpt": "Looking for a refreshing twist on the classic IPA experience? BrewVo Hoppy Camper Colorado IPA is a super exclusive NA beer that you won't be able to find anywhere outside of the Golden Colorado area. It delivers a unique blend of flavors that perfectly balances resinous pine with vibrant citrus, rich dark berries, and a hint of delicate florality. Crafted with an unconventional trio of hops—Simcoe, Talus, and Audacia—this heavily dry-hopped brew offers complexity and depth that will tantalize the taste buds of any craft beer enthusiast. Whether savored by"
+    },
+    {
+      "id": 36254,
+      "name": "Ted Segers Unleaded Regal Brew",
+      "brand": "ted",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/ted-segers-unleaded-regal/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2025/04/ted-segers-unleaded-regal-brew.jpg",
+      "styles": [
+        "Lagers & Lights"
+      ],
+      "stock_quantity": 163,
+      "description_excerpt": "Unleaded Regal Brew by Ted Segers stands out in the non-alcoholic beer market as a crisp, light-bodied lager crafted for those who seek the essence of beer without the effects of alcohol. With an alcohol content of less than 0.5% ABV, this brew offers a refreshing experience that doesn't compromise on taste. Its clean, pilsner-style profile is characterized by subtle malt sweetness and a hint of bitter citrus, making it a suitable choice for various occasions. The brand, founded by actor and non-alcoholic beer enthusiast Dax Shepard alongside his childhood"
+    },
+    {
+      "id": 40486,
+      "name": "Best Day Hazy IPA",
+      "brand": "best",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/best-day-hazy-ipa/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/04/bestdaynonalcoholichazyipanabeermarket-1.jpg",
+      "styles": [
+        "Hazy IPA",
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 7,
+      "description_excerpt": "Best Day's Hazy IPA is an invigorating non-alcoholic option that delights the senses with its rich, fruity aromas. This hazy IPA showcases a symphony of tropical hop flavors that envelop the palate, leading to a pleasingly subtle bitterness on the finish. With a luscious medium body, it offers a smooth and complex citrus profile, complemented by a full and lively mouthfeel that wraps up with a dry finish. Crafted with just four natural ingredients—water, barley, hops, and yeast—this beer is a guilt-free indulgence, being low in calories, carbs, and sugar."
+    }
+  ]
+}

@@ -93,5 +93,30 @@
     "week": "2026-11-24",
     "product_id": 40885,
     "name": "Athletic Brewing Aftershift Zesty Session"
+  },
+  {
+    "week": "2026-12-03",
+    "product_id": 40214,
+    "name": "Rhinegeist Brewery Ghost Pils"
+  },
+  {
+    "week": "2026-12-03",
+    "product_id": 40826,
+    "name": "Bright Barrel Appalachian Golden IPA"
+  },
+  {
+    "week": "2026-12-03",
+    "product_id": 40814,
+    "name": "BrewVo Hoppy Camper Colorado IPA"
+  },
+  {
+    "week": "2026-12-03",
+    "product_id": 36254,
+    "name": "Ted Segers Unleaded Regal Brew"
+  },
+  {
+    "week": "2026-12-03",
+    "product_id": 40486,
+    "name": "Best Day Hazy IPA"
   }
 ]
