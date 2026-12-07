@@ -118,5 +118,30 @@
     "week": "2026-12-03",
     "product_id": 40486,
     "name": "Best Day Hazy IPA"
+  },
+  {
+    "week": "2026-12-10",
+    "product_id": 40742,
+    "name": "Excursion Brewing Easy Peasy Mexican Style Lager"
+  },
+  {
+    "week": "2026-12-10",
+    "product_id": 36923,
+    "name": "Good Liar American IPA"
+  },
+  {
+    "week": "2026-12-10",
+    "product_id": 38102,
+    "name": "Wellbeing Hellraiser Dark Amber"
+  },
+  {
+    "week": "2026-12-10",
+    "product_id": 41201,
+    "name": "Tommyknocker NA Blood Orange IPA"
+  },
+  {
+    "week": "2026-12-10",
+    "product_id": 41209,
+    "name": "Harley Davidson Road King West Coast IPA"
   }
 ]

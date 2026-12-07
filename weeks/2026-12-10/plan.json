@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-10",
+  "publish_at": "2026-12-10T10:00:00-05:00",
+  "social_at": "2026-12-10T12:00:00-05:00",
+  "theme": "occasion",
+  "theme_label": "Holiday party",
+  "beers": [
+    {
+      "id": 40742,
+      "name": "Excursion Brewing Easy Peasy Mexican Style Lager",
+      "brand": "excursion",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/excursion-brewing-easy-peasy-mexican-style-lager/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2026/07/excursionbrewingeasypeasynonalcoholicmexicanlagernabeermarket.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "Cerveza",
+        "Lager",
+        "Lagers & Lights"
+      ],
+      "stock_quantity": 242,
+      "description_excerpt": "Excursion Brewing's (by Fat Head Brewing) Easy Peasy Mexican Style Lager is a refreshing non-alcoholic option that offers a delightful taste experience. Brewed by the award-winning team at Fat Head's Brewery in Middleburg Heights, Ohio, this lager is crafted with care to ensure quality and flavor. With an ABV of less than 0.5%, Easy Peasy boasts a crisp, light-bodied malt backbone that perfectly complements the bright notes of fresh lime and a subtle hint of sea salt. This balance makes it an ideal choice for those seeking a flavorful beverage"
+    },
+    {
+      "id": 36923,
+      "name": "Good Liar American IPA",
+      "brand": "good",
+      "price": "3.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/good-liar-american-ipa/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2025/05/Good-Liar-American-IPA-na-beer-market.jpg?fit=480%2C480&ssl=1",
+      "styles": [
+        "Featured Beer",
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 240,
+      "description_excerpt": "Good Liar’s American IPA, previously known as the Midwest IPA, is a non-alcoholic brew that blends the boldest elements of East and West Coast styles into one strikingly balanced beer. Crafted for those spontaneous late nights and the responsibilities that follow the next morning, this IPA delivers all the flavor without the alcohol. Brewed with Centennial hops to provide a smooth, assertive bitterness, it’s elevated by the bright citrus and stone fruit notes from Citra and Amarillo hops. The result is a crisp, crushable IPA that doesn’t hold back on"
+    },
+    {
+      "id": 38102,
+      "name": "Wellbeing Hellraiser Dark Amber",
+      "brand": "wellbeing",
+      "price": "5.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/wellbeing-hellraiser-dark-amber/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2025/07/hellraiser-dark-amber-wellbeing-brewing-na-beer-market.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "Amber"
+      ],
+      "stock_quantity": 22,
+      "description_excerpt": "Hellraiser Dark Amber from WellBeing Brewing is a non-alcoholic beer crafted for those moments when the energy is high and good company is all around. This bold, hop-forward amber delivers a satisfying blend of floral aromas and spicy hop character, striking just the right balance to appeal to fans of classic craft styles. With its rich flavor profile and smooth finish, Hellraiser offers a full-flavored experience that doesn’t compromise on taste, making it an ideal choice for social occasions without the alcohol."
+    },
+    {
+      "id": 41201,
+      "name": "Tommyknocker NA Blood Orange IPA",
+      "brand": "tommyknocker",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/tommyknocker-na-blood-orange-ipa/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2026/10/tommyknockernonalcoholicbloodorangeIPAanbeermarket-1.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "Fruity IPA",
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 150,
+      "description_excerpt": "Experience the refreshing burst of Tommyknocker NA Blood Orange IPA, a delightful non-alcoholic brew that stands out with its vibrant hops and zesty blood orange essence. Crafted with hand-zested blood orange peels, this IPA delivers a juicy flavor profile that satisfies the palate without the buzz, making it an ideal choice for those leading an active lifestyle. Though it may be tough to find outside of Colorado, this flavorful brew promises a unique drinking experience that is hard to resist. For those looking to enjoy the essence of an IPA"
+    },
+    {
+      "id": 41209,
+      "name": "Harley Davidson Road King West Coast IPA",
+      "brand": "harley",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/harley-davidson-road-king-west-coast-ipa/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2026/10/harleydavidsonroadkingnonalcoholicwestcoastipanabeermarket-1.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 244,
+      "description_excerpt": "Experience the exhilarating essence of the open road with the Harley Davidson Road King West Coast IPA, the perfect non-alcoholic brew for those seeking bold flavor without compromise. Crafted in collaboration with Wisconsin Brewing Company, this ultimate refreshing West Coast IPA features a remarkable blend of premium hops that guarantee a vibrant taste experience. With only 60 calories per 16 ounces and less than .5% alcohol by volume, the Road King IPA allows beer enthusiasts to enjoy a satisfying sip without the typical drawbacks. Each pour reveals a crisp and"
+    }
+  ]
+}

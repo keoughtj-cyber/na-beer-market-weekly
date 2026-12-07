@@ -1,0 +1,38 @@
+{
+  "post_id": 41890,
+  "status": "scheduled",
+  "edit_link": "https://market.nabeerclub.com/wp-admin/post.php?post=41890&action=edit",
+  "preview_link": "https://market.nabeerclub.com/?p=41890&preview=true",
+  "media_id": 41891,
+  "media_url": "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-10-1.png",
+  "media_urls": [
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-10-1.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-10-slide1-1.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-10-slide2-1.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-10-slide3-1.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-10-slide4-1.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-10-slide5-1.png"
+  ],
+  "slide_media_ids": [
+    41892,
+    41893,
+    41894,
+    41895,
+    41896
+  ],
+  "link": "https://market.nabeerclub.com/?p=41890",
+  "approved_by": "auto-routine",
+  "approved_at": "2026-12-07T18:34:58.892399+00:00",
+  "buffer": {
+    "instagram": {
+      "id": "6b16fc5357a09a31f3049881",
+      "status": "scheduled",
+      "dueAt": "2026-12-10T17:00:00.000Z"
+    },
+    "facebook": {
+      "id": "6b16fc5326c4a332f5303fa3",
+      "status": "scheduled",
+      "dueAt": "2026-12-10T17:00:00.000Z"
+    }
+  }
+}
