@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-17",
+  "publish_at": "2026-12-17T10:00:00-05:00",
+  "social_at": "2026-12-17T12:00:00-05:00",
+  "theme": "occasion",
+  "theme_label": "Holiday party",
+  "beers": [
+    {
+      "id": 41163,
+      "name": "Athletic Brewing Cold Off the Press Pilsner",
+      "brand": "athletic",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/athletic-brewing-cold-off-the-press-pilsner/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/10/athleticbrewingcoldoffthepressnonalcoholicpilsnerwitholiveoilnabeermarket-1.jpg",
+      "styles": [
+        "Pilsner"
+      ],
+      "stock_quantity": 12,
+      "description_excerpt": "Experience a delightful twist on tradition with Athletic Brewing's Cold Off the Press Pilsner, an innovative collaboration with Graza. This smooth and refreshing pilsner is uniquely brewed with Extra Virgin Olive Oil, delivering a taste profile that will elevate any occasion. Crafted for the discerning palate, Cold Off the Press features a classic pils-style essence, infused with herbal, floral, and zesty lemon notes, culminating in an extraordinarily clean and dry finish. With only 60 calories and 14 grams of carbohydrates, it’s a guilt-free indulgence for any time of day. The"
+    },
+    {
+      "id": 40776,
+      "name": "Bulltown Brewing Midwest IPA",
+      "brand": "bulltown",
+      "price": "5.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/bulltown-brewing-midwest-ipa/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/07/bulltownbrewingnonalcoholicmidwestipanabeermarket-1.jpg",
+      "styles": [
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 114,
+      "description_excerpt": "Experience the vibrant essence of the Bulltown Brewing Midwest IPA, a non-alcoholic beer that perfectly balances boldness and crispness in every sip. This delightful brew bursts with flavors of pine and resin, evoking the freshness of a damp forest, while its clean, brilliant gold malt backbone ensures a satisfying and snappy finish. Designed for those who appreciate flavor without the alcohol, the Bulltown Midwest IPA delivers an invigorating taste experience that is both refreshing and memorable. For a diverse selection of flavors and styles, shop for non-alcoholic beer and discover"
+    },
+    {
+      "id": 41063,
+      "name": "Atmos Brewing Prospect Amber",
+      "brand": "atmos",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/atmos-brewing-prospect-amber/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/09/atmosbrewingprospectnonalcoholicambernabeermarket-1.jpg",
+      "styles": [
+        "Amber"
+      ],
+      "stock_quantity": 118,
+      "description_excerpt": "Experience the rich heritage of craft beer with Atmos Brewing's Prospect Amber, an exceptional American Amber Ale now available without the alcohol. This unique brew, inspired by Sawtooth Brewery's celebrated False Summit Amber Ale, showcases the potential of flavor without compromise. Crafted from premium Idaho 2-Row Barley and Caramel Malt, the malt profile brings a delightful balance of sweetness and body. Complemented by Idaho Cascade and Idaho Saaz hops, each sip delivers a harmonious blend of earthy and citrusy notes, making it an ideal choice for those seeking a satisfying"
+    },
+    {
+      "id": 41182,
+      "name": "Go Brewing Head On American Wheat",
+      "brand": "go",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/go-brewing-head-on-american-wheat/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/10/gobrewingheadonamericanwheatnonalcoholicbeeravailableonnabeermarket.jpg",
+      "styles": [
+        "Wheat"
+      ],
+      "stock_quantity": 132,
+      "description_excerpt": "Refreshingly smooth and bursting with flavor, Head On American Wheat promises a delightful taste experience that goes beyond expectations. This hazy, easy-drinking non-alcoholic beer complements its bright notes of orange peel with the comforting essence of fresh-baked wheat, creating an invigorating profile suitable for any occasion. With only 30 calories, this brew is not just delicious but also light, allowing enjoyment without compromise. Crafted from high-quality ingredients like wheat, barley, hops, orange peel, and natural flavors, Head On Wheat delivers a balanced and vibrant sip that appeals to both beer"
+    },
+    {
+      "id": 41949,
+      "name": "Deschutes Patagonia Provisions Organic Golden",
+      "brand": "deschutes",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/deschutes-patagonia-provisions-organic-golden/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/12/deschutespatagoniaproisionsnonalcoholicorganicgoldnabeermarket-1.jpg",
+      "styles": [
+        "Golden"
+      ],
+      "stock_quantity": 700,
+      "description_excerpt": "You've been out all day. Trail, yard, beach, wherever. You want something cold and crisp that won't slow you down or weigh you down. Patagonia Provisions NA Organic Golden is the non-alcoholic version of Deschutes' Organic Lager. It's bright, clean and light, with only 16 IBU of bitterness and 64 calories a can. Every grain and hop in it is organic: 2-row barley, rye and Kernza, with Helios and Adeena hops. Kernza is a perennial grain that helps build healthier soil and protect waterways. So your beer does a little"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "post_id": 42234,
+  "status": "draft",
+  "edit_link": "https://market.nabeerclub.com/wp-admin/post.php?post=42234&action=edit",
+  "preview_link": "https://market.nabeerclub.com/?p=42234&preview=true",
+  "media_id": 42235,
+  "media_url": "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-17.png",
+  "media_urls": [
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-17.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-17-slide1.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-17-slide2.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-17-slide3.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-17-slide4.png",
+    "https://market.nabeerclub.com/wp-content/uploads/2026/12/na-beer-market-weekly-picks-2026-12-17-slide5.png"
+  ],
+  "slide_media_ids": [
+    42236,
+    42237,
+    42238,
+    42239,
+    42240
+  ],
+  "link": "https://market.nabeerclub.com/?p=42234",
+  "skipped": "Buffer API returned 401 (Access token is not valid); post reverted to draft"
+}
