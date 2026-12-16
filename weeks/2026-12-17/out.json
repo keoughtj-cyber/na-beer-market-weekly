@@ -1,6 +1,6 @@
 {
   "post_id": 42234,
-  "status": "draft",
+  "status": "scheduled",
   "edit_link": "https://market.nabeerclub.com/wp-admin/post.php?post=42234&action=edit",
   "preview_link": "https://market.nabeerclub.com/?p=42234&preview=true",
   "media_id": 42235,
@@ -21,5 +21,18 @@
     42240
   ],
   "link": "https://market.nabeerclub.com/?p=42234",
-  "skipped": "Buffer API returned 401 (Access token is not valid); post reverted to draft"
+  "approved_by": "tyler",
+  "approved_at": "2026-12-16T22:05:25.442256+00:00",
+  "buffer": {
+    "instagram": {
+      "id": "6b230b261025fd7c73c272e5",
+      "status": "scheduled",
+      "dueAt": "2026-12-17T17:00:00.000Z"
+    },
+    "facebook": {
+      "id": "6b230b261025fd7c73c279d6",
+      "status": "scheduled",
+      "dueAt": "2026-12-17T17:00:00.000Z"
+    }
+  }
 }

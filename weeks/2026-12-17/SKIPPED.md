@@ -1,4 +1,4 @@
-# Week 2026-12-17 skipped
+# Week 2026-12-17 skipped (RESOLVED 2026-12-16: published after Tyler fixed the Buffer secret; see out.json)
 
 **Reason:** Buffer rejected the API key, so the Instagram and Facebook posts could not be scheduled. Per ROUTINE.md we never half-publish, so the WordPress post was put back to draft.
 
