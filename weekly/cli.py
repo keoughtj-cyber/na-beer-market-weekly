@@ -5,7 +5,7 @@
   python -m weekly publish --date YYYY-MM-DD --approved-by NAME [--dry-run]
   python -m weekly buffer-channels
 
---date is the day the week goes live (defaults to the next Thursday, or its holiday override).
+--date is the day the week goes live (defaults to the next Wednesday, or its holiday override).
 Nothing here publishes without `publish --approved-by`, and even then the post
 is *scheduled* for the configured day and time, not pushed out immediately.
 """

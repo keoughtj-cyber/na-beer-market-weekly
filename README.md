@@ -16,10 +16,10 @@ rather than publishing something half-made.
 | When | What happens |
 |---|---|
 | Monday | A scheduled Claude session follows [ROUTINE.md](ROUTINE.md): `pick`, write `copy.json` per [COPY_GUIDE.md](COPY_GUIDE.md), `draft`, self-check, then `publish`. |
-| Thursday 10:00 ET | WordPress publishes the post. |
-| Thursday 11:00 ET | Mailchimp RSS emails the post. |
-| Thursday 12:00 ET | Buffer posts the carousel to Instagram and Facebook (orders peak around noon and 5pm ET). |
-| Holiday weeks | `config.json → date_overrides` moves a week: Thanksgiving, Christmas Eve and New Year's Eve Thursdays move to the Tuesday before. Mailchimp RSS checks Tuesdays and Thursdays, so the email follows. |
+| Wednesday 10:00 ET | WordPress publishes the post. |
+| Wednesday 11:00 ET | Mailchimp RSS emails the post. |
+| Wednesday 12:00 ET | Buffer posts the carousel to Instagram and Facebook (orders peak around noon and 5pm ET). |
+| Holiday weeks | `config.json → date_overrides` moves a week: Used for Thanksgiving 2026 (moved to Tuesday). Since 2026-12-16 every week goes out on Wednesday (Tyler); the Mailchimp RSS campaign must check Wednesdays. |
 | Any check fails | Nothing is published, and `weeks/<date>/SKIPPED.md` records why. |
 
 ## Commands
@@ -35,7 +35,7 @@ python -m weekly buffer-test --date 2026-11-05                       # save the 
 python -m unittest discover -s tests
 ```
 
-`--date` is the day the week goes live (normally Thursday). `--dry-run` renders locally and never
+`--date` is the day the week goes live (normally Wednesday). `--dry-run` renders locally and never
 writes to WordPress or Buffer.
 
 ## How beers are picked
@@ -73,4 +73,4 @@ The environment's network policy must allow `market.nabeerclub.com` and `api.buf
 - The Market host returns 406 to Python's default User-Agent, so `weekly/http.py`
   sends a curl-like one.
 
-- `email/mailchimp-rss-template.html`: the HTML of the Mailchimp RSS campaign (house look: cream, red bar, Georgia). The email body is not the web post: `draft` saves a phone-first, table-based version as post meta `nabc_email_html` (preview in `weeks/<date>/email-preview.html`), and Market Code Snippet #36 serves that meta in the weekly-picks feed. The campaign "NA Beer Market - Weekly Picks (RSS)" (checks Tuesdays and Thursdays 11:00 ET and sends only when the feed has a new post).
+- `email/mailchimp-rss-template.html`: the HTML of the Mailchimp RSS campaign (house look: cream, red bar, Georgia). The email body is not the web post: `draft` saves a phone-first, table-based version as post meta `nabc_email_html` (preview in `weeks/<date>/email-preview.html`), and Market Code Snippet #36 serves that meta in the weekly-picks feed. The campaign "NA Beer Market - Weekly Picks (RSS)" (checks Wednesdays 11:00 ET (Tuesdays/Thursdays before 2026-12-16) and sends only when the feed has a new post).

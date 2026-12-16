@@ -97,17 +97,17 @@ class RenderTests(unittest.TestCase):
 
 
 class ScheduleTests(unittest.TestCase):
-    def test_next_thursday_10am_eastern(self):
+    def test_next_wednesday_10am_eastern(self):
         d = next_publish_date(CFG, dt.date(2026, 11, 2))  # Monday
-        self.assertEqual(d, dt.date(2026, 11, 5))
-        self.assertEqual(next_publish_date(CFG, dt.date(2026, 11, 5)), dt.date(2026, 11, 12))
-        self.assertEqual(publish_at(CFG, d).isoformat(), "2026-11-05T10:00:00-05:00")
-        self.assertEqual(social_at(CFG, d).isoformat(), "2026-11-05T12:00:00-05:00")
+        self.assertEqual(d, dt.date(2026, 11, 4))
+        self.assertEqual(next_publish_date(CFG, dt.date(2026, 11, 4)), dt.date(2026, 11, 11))
+        self.assertEqual(publish_at(CFG, d).isoformat(), "2026-11-04T10:00:00-05:00")
+        self.assertEqual(social_at(CFG, d).isoformat(), "2026-11-04T12:00:00-05:00")
 
     def test_holiday_overrides(self):
-        self.assertEqual(next_publish_date(CFG, dt.date(2026, 11, 23)), dt.date(2026, 11, 24))
-        self.assertEqual(next_publish_date(CFG, dt.date(2026, 12, 21)), dt.date(2026, 12, 22))
-        self.assertEqual(next_publish_date(CFG, dt.date(2026, 12, 28)), dt.date(2026, 12, 29))
+        # Wednesdays from 2026-12-16 (Tyler); no holiday moves left for Dec.
+        self.assertEqual(next_publish_date(CFG, dt.date(2026, 12, 21)), dt.date(2026, 12, 23))
+        self.assertEqual(next_publish_date(CFG, dt.date(2026, 12, 28)), dt.date(2026, 12, 30))
         self.assertEqual(pick.theme_for(dt.date(2026, 11, 24), CFG)[1], "Thanksgiving table")
 
 

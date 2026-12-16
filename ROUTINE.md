@@ -9,7 +9,7 @@ Work in a clone of this repo on `main`. Secrets come from the environment
 
 1. `pip install -r requirements.txt`, then `python -m unittest discover -s tests`.
    If tests fail, stop and skip the week (step 8).
-2. Work out the date: the coming Thursday, or the holiday override in config.json (`python -m weekly pick` handles both by default, and `plan.json` records the date).
+2. Work out the date: the coming Wednesday, or the holiday override in config.json (`python -m weekly pick` handles both by default, and `plan.json` records the date).
    If `weeks/<date>/out.json` already says `"status": "scheduled"`, the week is
    done, so stop. If it says `"draft"`, go straight to step 5.
 3. `python -m weekly pick`. If it exits with "only N eligible beers", rerun once
