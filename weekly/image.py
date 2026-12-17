@@ -109,7 +109,7 @@ def compose(headline, image_urls, out_path, footer="Shop at nabeermarket.com",
 
 
 def beer_slide(beer, index, total, out_path, footer="Shop at nabeermarket.com", fetch=_fetch):
-    """One carousel slide per beer: big photo, name, style and price."""
+    """One carousel slide per beer: big photo, name and style. No price (Tyler 2026-12-17: no prices in social posts)."""
     img = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(img)
 
@@ -131,7 +131,7 @@ def beer_slide(beer, index, total, out_path, footer="Shop at nabeermarket.com", 
     d.rounded_rectangle([W - side - cw - 20, top + 20, W - side - 20, top + 74], radius=27, fill=RED)
     d.text((W - side - cw - 2, top + 30), label, font=chip, fill="white")
 
-    # Name (up to two lines), then style and price
+    # Name (up to two lines), then style (no price on social, Tyler 2026-12-17)
     y = top + panel_h + 36
     size = 58
     while size > 36:
@@ -144,8 +144,6 @@ def beer_slide(beer, index, total, out_path, footer="Shop at nabeermarket.com", 
         d.text((side, y), ln, font=nf, fill=INK)
         y += size + 10
     meta = ", ".join(beer.get("styles", [])[:2]) or "NA beer"
-    if beer.get("price"):
-        meta += f"  ·  ${float(beer['price']):.2f} a can"
     d.text((side, y + 8), meta.upper(), font=_font(30), fill=RED)
 
     # Footer

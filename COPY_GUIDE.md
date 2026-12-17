@@ -47,3 +47,7 @@ as a gift, and they open one can a day from Dec 13 to Dec 24 (12 nights; it arri
 | `facebook_caption` | 1 to 3 sentences and **must contain `{url}`**, which is replaced by the post link. |
 
 All fields are plain text. HTML is escaped, and a blank line starts a new paragraph.
+
+
+## No prices on social (Tyler, 2026-12-17)
+Instagram and Facebook captions never mention a price (no "$" amounts, no "a can" prices), and the carousel slides don't show one. The lint rejects a caption with a $ amount. Prices can still appear on the web post and in the email.

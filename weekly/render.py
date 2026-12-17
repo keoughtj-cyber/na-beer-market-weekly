@@ -40,6 +40,11 @@ def lint_copy(copy):
     hits = [b for b in BANNED if b in joined]
     if hits:
         raise SystemExit(f"copy.json contains banned phrases: {hits}")
+    # No prices in social captions (Tyler 2026-12-17). The web post and email may still show them.
+    import re
+    for k in ("instagram_caption", "facebook_caption"):
+        if re.search(r"\$\s?\d", copy[k]):
+            raise SystemExit(f"{k} must not contain a price (no prices in social posts)")
     if "{" in joined or "}" in joined:
         raise SystemExit("copy.json has a leftover {placeholder}")
     short = [k for k, v in copy["blurbs"].items() if len(v.strip()) < 60]
