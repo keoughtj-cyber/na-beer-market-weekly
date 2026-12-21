@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "publish_at": "2026-12-23T10:00:00-05:00",
+  "social_at": "2026-12-23T12:00:00-05:00",
+  "theme": "occasion",
+  "theme_label": "Holiday party",
+  "beers": [
+    {
+      "id": 40087,
+      "name": "Rationale Brewing Kolsch Style",
+      "brand": "rationale",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/rationale-brewing-kolsch-style/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/01/rationalebrewingnonalcoholickolschstylenabeermarket.jpg",
+      "styles": [
+        "Kolsch",
+        "Lagers & Lights"
+      ],
+      "stock_quantity": 93,
+      "description_excerpt": "Rationale Brewing's K\u00f6lsch Style is a crisp and refreshing non-alcoholic beer that masterfully balances subtle notes of fruit, breadiness, and spice. Its dry finish invites you to enjoy another sip, making it an irresistible choice for any occasion. Crafted with care, this K\u00f6lsch features a wholesome blend of water, barley, yeast, and hops, offering a delightful experience perfect for both casual gatherings and more refined moments. With only 60 calories and 11g of carbs per serving, it is a guilt-free option that does not compromise on flavor. Whether it's the"
+    },
+    {
+      "id": 41946,
+      "name": "Deschutes Fresh Squeezed NA IPA",
+      "brand": "deschutes",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/deschutes-fresh-squeezed-na-ipa/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/12/deschutesbrewingnonalcoholicfreshsqueezedipanabeermarket-1.jpg",
+      "styles": [
+        "IPA",
+        "IPA & Hoppy",
+        "Juicy IPA"
+      ],
+      "stock_quantity": 701,
+      "description_excerpt": "You crack the can and the smell hits first: bright orange, ripe passionfruit. You take a sip and check the label. Yep, still under 0.5% ABV. Fresh Squeezed NA IPA keeps the juicy taste of Deschutes' original Fresh Squeezed. Citra and Mosaic hops bring the citrus and tropical fruit. Two-row, Munich and Crystal malts give it a balanced backbone, so the 50 IBU of bitterness lands clean, not harsh. It's easy to drink and only 83 calories a can. It also took gold for Non-Alc IPA at the 2024 US"
+    },
+    {
+      "id": 40101,
+      "name": "3 Kings Brewing Lunar Eclipse Royal Dark",
+      "brand": "3",
+      "price": "5.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/3-kings-brewing-lunar-pareidolia-stout/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/10/threekingslunareclipsenonalcoholicdarkbrewnabeermarket.jpg",
+      "styles": [
+        "Dark"
+      ],
+      "stock_quantity": 41,
+      "description_excerpt": "Dark, smooth, distinguished, and made for after-hours enjoyment, Three Kings\u2019 Lunar Eclipse Royal Dark is a bold functional non-alcoholic functional dark brew with rich roasted character and a modern edge. Crafted for people who want more than an ordinary alcohol alternative, this functional non-alcoholic beer delivers deep flavor, satisfying body, and the kind of complexity you expect from a thoughtfully brewed dark craft beverage. Lunar Eclipse layers roasted flavor, organic ingredients, vegan ingredients, and brewed with our proprietary blend of trace minerals and signature adaptogenic Feel Good Blend of ashwagandha,"
+    },
+    {
+      "id": 41943,
+      "name": "Steven's Point Amber NA",
+      "brand": "steven's",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/stevens-point-amber-na/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/12/stevenspointbrewingnonalcoholicamberalenabeermarket-1.jpg",
+      "styles": [
+        "Amber"
+      ],
+      "stock_quantity": 691,
+      "description_excerpt": "It's Friday. The fish fry line is out the door, the cod is coming out golden, and everyone at your table is ordering a beer. You want one too. You just don't want the alcohol. Point Amber NA is a classic Wisconsin amber, minus the buzz. Sweet caramel malt gives it a rich, medium body. A light blend of hops keeps it balanced and smooth, at just 14 IBU. Bring it to the lake. Crack one in the stands. Pour it next to your fish fry. It's under 0.5% ABV,"
+    },
+    {
+      "id": 41183,
+      "name": "Go Brewing Cold Standard American Light Brew",
+      "brand": "go",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/go-brewing-cold-standard-american-light-brew/",
+      "image": "https://market.nabeerclub.com/wp-content/uploads/2026/10/gobrewingcoldstandardnonalcoholiclitebeernabeermarket.jpg",
+      "styles": [
+        "Lagers & Lights"
+      ],
+      "stock_quantity": 73,
+      "description_excerpt": "Experience the refreshing simplicity of Go Brewing's Cold Standard American Light Brew, the perfect non-alcoholic beer for any occasion. Crafted with precision, this beer boasts a crisp and clean profile that makes it endlessly drinkable, ensuring it becomes a staple in any cooler. With just 45 calories and a maximum of 0.5% ABV, this light brew is easy on the palate and the waistline. Brewed using noble hops, water, barley, corn, yeast, and natural flavors, it presents a lovely dark yellow hue that invites you to indulge. The aroma unfolds"
+    }
+  ]
+}
