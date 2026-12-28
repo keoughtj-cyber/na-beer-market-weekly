@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-30",
+  "publish_at": "2026-12-30T10:00:00-05:00",
+  "social_at": "2026-12-30T12:00:00-05:00",
+  "theme": "occasion",
+  "theme_label": "New Year and Dry January",
+  "beers": [
+    {
+      "id": 40085,
+      "name": "Rationale Brewing Japanese Style Dry",
+      "brand": "rationale",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/rationale-brewing-japanese-style-dry/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2026/01/rationalebrewingnonalcoholicjapanesestylenabeermarket.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "Lagers & Lights",
+        "Rice"
+      ],
+      "stock_quantity": 79,
+      "description_excerpt": "Rationale Brewing's Japanese Style Dry is a refreshing, crisp lager crafted with a unique blend of rice and pilsner malts. This delightful brew features subtle notes of cherry blossom that mingle with a hint of grain, offering a gentle floral and fruity experience enhanced by Saphir hops. Celebrated as one of \"The 9 Best Japanese Beers, According to Experts\" by Esquire, this non-alcoholic beer promises to tantalize the taste buds with its light yet complex profile. At just 80 calories per serving, it’s a guilt-free choice that combines flavor with"
+    },
+    {
+      "id": 40972,
+      "name": "Switchback Brewing Krush NA IPA",
+      "brand": "switchback",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/switchback-brewing-krush-na-ipa/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2026/08/SwitchbackKrushNAIPA-1.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "IPA",
+        "IPA & Hoppy"
+      ],
+      "stock_quantity": 44,
+      "description_excerpt": "Experience a vibrant taste sensation with Switchback Brewing's Krush NA IPA, a full-bodied hazy non-alcoholic IPA that tantalizes the senses. This remarkable brew opens up with a bright tropical aroma, delivering layers of hop flavor that burst with notes of orange, citrus, and exotic fruit. Crafted in collaboration with Yakima Chief Hops and Sustainable Beverage Technologies, Krush NA IPA embodies over two decades of brewing excellence at Switchback. Utilizing BrewVo® technology, this non-alcoholic IPA achieves bold hop aromas and a smooth, satisfying body, all while maintaining exceptional drinkability. The innovative"
+    },
+    {
+      "id": 38780,
+      "name": "Go Brewing F*k'in Pum'kin",
+      "brand": "go",
+      "price": "4.99",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/go-brewing-fkin-pumpkin/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2025/09/fkinpumkinnonalcoholicpumpkinbeerbygobrewingonthenabeermarket-1.png?fit=960%2C960&ssl=1",
+      "styles": [
+        "Pumpkin"
+      ],
+      "stock_quantity": 30,
+      "description_excerpt": "Go Brewing introduces F*k'in Pum'kin*, a bold seasonal release available exclusively to its Beer Club members. Crafted as a special thank-you to loyal fans, this non-alcoholic brew skips the gimmicks and goes straight for what matters—rich, fresh flavor. Brewed with real pumpkin purée and a warming blend of fall spices including cinnamon, nutmeg, clove, allspice, and ginger, it's designed to capture the essence of autumn in every sip. With a smooth, spiced character and just 113 calories per serving, this limited-edition beer balances warmth and drinkability without the buzz. At"
+    },
+    {
+      "id": 41940,
+      "name": "Steven's Point Snow Pilot Pistachio Nut Brown NA",
+      "brand": "steven's",
+      "price": "4.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/stevens-point-snow-pilot-pistachio-nut-brown-na/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2026/12/stevenspointbrewingsnowpilotpistachionutbrownalenonalcoholicnabeermarket-1.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "Brown Ale",
+        "Dark"
+      ],
+      "stock_quantity": 56,
+      "description_excerpt": "Your boots are dripping by the door. Your cheeks are still pink from the last run. You want something cozy in your hand, and you want to keep a clear head for the rest of the day. Snow Pilot NA is a nut brown made for that moment. Maris Otter malt brings a toasty, nutty base. Pistachio adds a soft, sweet finish. Mount Hood hops keep it smooth, with only 16 IBU of bitterness. It's under 0.5% ABV. The only highs you'll get are on the slopes and on your"
+    },
+    {
+      "id": 40102,
+      "name": "3 Kings Brewing Modern Lover Italian Pilsner",
+      "brand": "3",
+      "price": "5.49",
+      "permalink": "https://market.nabeerclub.com/buy-non-alcoholic-beer/3-kings-brewing-modern-lover-italian-pilsner/",
+      "image": "https://i0.wp.com/market.nabeerclub.com/wp-content/uploads/2026/10/threekingsbrewingkombuchamodernlovernonalcoholicitalianpilsnernabeermarket-1.jpg?fit=960%2C960&ssl=1",
+      "styles": [
+        "Pilsner"
+      ],
+      "stock_quantity": 81,
+      "description_excerpt": "Meet Modern Lover, a crisp, refreshing functional non-alcoholic Italian Pilsner made for good times, great company, and living fully in the moment. This functional non-alcoholic beer brings together the bright, easy-drinking character of a classic Italian-Style Pilsner with trace minerals and our signature adaptogenic Feel Good Blend of ashwagandha, maca, and shilajit. Brewed with carefully selected premium hops, vegan ingredients, and organic ingredients for a clean finish, Modern Lover delivers the craft beer experience you love without the alcohol. This functional N/A beer blend adds a modern twist to a"
+    }
+  ]
+}

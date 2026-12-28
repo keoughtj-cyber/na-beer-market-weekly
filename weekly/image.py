@@ -1,6 +1,7 @@
 """Compose the weekly social image (1080x1350, 4:5) from product photos."""
 import io
 import os
+import re
 import urllib.request
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -26,10 +27,26 @@ def _font(size):
     return ImageFont.load_default(size)
 
 
+def _origin_url(url):
+    """Jetpack Photon URL (i0.wp.com/<host>/<path>?...) -> the original file URL."""
+    m = re.match(r"https?://i\d\.wp\.com/([^?]+)", url or "")
+    return "https://" + m.group(1) if m else None
+
+
 def _fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return Image.open(io.BytesIO(r.read())).convert("RGB")
+    urls = [url]
+    origin = _origin_url(url)
+    if origin:
+        urls.append(origin)  # the CDN can be unreachable from the routine's network
+    last = None
+    for u in urls:
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return Image.open(io.BytesIO(r.read())).convert("RGB")
+        except Exception as e:  # try the next URL
+            last = e
+    raise last
 
 
 def _wrap(draw, text, font, width):

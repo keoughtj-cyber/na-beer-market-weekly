@@ -193,5 +193,30 @@
     "week": "2026-12-23",
     "product_id": 41183,
     "name": "Go Brewing Cold Standard American Light Brew"
+  },
+  {
+    "week": "2026-12-30",
+    "product_id": 40085,
+    "name": "Rationale Brewing Japanese Style Dry"
+  },
+  {
+    "week": "2026-12-30",
+    "product_id": 40972,
+    "name": "Switchback Brewing Krush NA IPA"
+  },
+  {
+    "week": "2026-12-30",
+    "product_id": 38780,
+    "name": "Go Brewing F*k'in Pum'kin"
+  },
+  {
+    "week": "2026-12-30",
+    "product_id": 41940,
+    "name": "Steven's Point Snow Pilot Pistachio Nut Brown NA"
+  },
+  {
+    "week": "2026-12-30",
+    "product_id": 40102,
+    "name": "3 Kings Brewing Modern Lover Italian Pilsner"
   }
 ]
