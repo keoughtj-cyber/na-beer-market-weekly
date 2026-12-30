@@ -9,22 +9,44 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 from .http import USER_AGENT
 
 W, H = 1080, 1350
-RED = (161, 20, 15)
-CREAM = (247, 241, 230)
-INK = (12, 25, 47)  # NA Beer Market navy
+# Brand book (NA Beer Club design system, Mark + Tyler 2026-12-30: every post follows it):
+# nabc-red, sand ground, Market navy ink, Oswald caps for headlines/labels,
+# Libre Franklin for text, footer = website + logo only (no CTA, no "link in bio").
+RED = (178, 26, 25)        # #B21A19 nabc-red
+CREAM = (239, 228, 208)    # #EFE4D0 sand ground
+PANEL = (255, 255, 255)
+INK = (13, 25, 49)         # #0D1931 market-navy (Market pieces)
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOGO = os.path.join(HERE, "..", "assets", "logo-market.png")
-FONT_CANDIDATES = [
-    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-    "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
-]
+ASSETS = os.path.join(HERE, "..", "assets")
+LOGO = os.path.join(ASSETS, "logo-market-transparent.png")
+FONTS = {
+    "display": os.path.join(ASSETS, "fonts", "Oswald-SemiBold.ttf"),
+    "display_bold": os.path.join(ASSETS, "fonts", "Oswald-Bold.ttf"),
+    "text": os.path.join(ASSETS, "fonts", "LibreFranklin-SemiBold.ttf"),
+}
 
 
-def _font(size):
-    for f in FONT_CANDIDATES:
-        if os.path.exists(f):
-            return ImageFont.truetype(f, size)
+def _font(size, kind="display"):
+    path = FONTS.get(kind, FONTS["display"])
+    if os.path.exists(path):
+        return ImageFont.truetype(path, size)
     return ImageFont.load_default(size)
+
+
+def _site(footer):
+    """Footer text is just the website, in caps (brand rule): 'Shop at x.com' -> 'X.COM'."""
+    return re.sub(r"^\s*shop at\s+", "", footer or "", flags=re.I).strip().upper()
+
+
+def _footer(img, d, footer, side=60, logo_box=(190, 110)):
+    """Brand footer: website (Oswald caps) left, Market logo right, on the sand ground."""
+    y_base = H - 70
+    d.text((side, y_base - 34), _site(footer), font=_font(34), fill=INK)
+    try:
+        logo = ImageOps.contain(Image.open(LOGO).convert("RGBA"), logo_box)
+        img.paste(logo, (W - side - logo.width, y_base - logo.height + 6), logo)
+    except OSError:
+        pass
 
 
 def _origin_url(url):
@@ -73,25 +95,26 @@ def compose(headline, image_urls, out_path, footer="Shop at nabeermarket.com",
     img = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(img)
 
-    # Headline band
-    band_h = 250
-    d.rectangle([0, 0, W, band_h], fill=RED)
-    size = 76
-    while size > 40:
+    # Eyebrow + headline (Oswald caps, ink on sand)
+    d.text((60, 70), "NA BEER MARKET · THIS WEEK'S PICKS", font=_font(28), fill=RED)
+    headline = headline.upper()
+    size = 84
+    while size > 44:
         font = _font(size)
         lines = _wrap(d, headline, font, W - 120)
         if len(lines) <= 2:
             break
         size -= 6
-    y = (band_h - len(lines) * (size + 12)) // 2
+    y = 118
     for ln in lines:
-        d.text(((W - d.textlength(ln, font=font)) // 2, y), ln, font=font, fill="white")
-        y += size + 12
+        d.text((60, y), ln, font=font, fill=INK)
+        y += size + 8
+    band_h = y + 10
 
     # Product grid: 3 on top, the rest below, centred
     urls = image_urls[:6]
     rows = [urls[:3], urls[3:]] if len(urls) > 3 else [urls]
-    top, bottom, gap = band_h + 40, H - 170 - 40, 24
+    top, bottom, gap = band_h + 30, H - 210, 24
     row_h = (bottom - top - gap * (len(rows) - 1)) // len(rows)
     cell_w = (W - 80 - gap * 2) // 3
     for r, row in enumerate(rows):
@@ -100,26 +123,17 @@ def compose(headline, image_urls, out_path, footer="Shop at nabeermarket.com",
         ry = top + r * (row_h + gap)
         for url in row:
             mask = Image.new("L", (cell_w, row_h), 0)
-            ImageDraw.Draw(mask).rounded_rectangle([0, 0, cell_w - 1, row_h - 1], radius=22, fill=255)
+            ImageDraw.Draw(mask).rounded_rectangle([0, 0, cell_w - 1, row_h - 1], radius=16, fill=255)
             try:
                 photo = ImageOps.fit(fetch(url), (cell_w, row_h), centering=(0.5, 0.5))
             except Exception as e:  # a missing photo shouldn't sink the week
                 print(f"warning: could not load {url}: {e}")
                 photo = Image.new("RGB", (cell_w, row_h), "white")
             img.paste(photo, (x, ry), mask)
+            d.rounded_rectangle([x, ry, x + cell_w - 1, ry + row_h - 1], radius=16, outline=INK, width=2)
             x += cell_w + gap
 
-    # Footer: white strip with logo + shop line
-    d.rectangle([0, H - 170, W, H], fill="white")
-    try:
-        logo = Image.open(LOGO).convert("RGBA")
-        logo = ImageOps.contain(logo, (250, 140))
-        img.paste(logo, (60, H - 170 + (170 - logo.height) // 2), logo)
-        fx = 60 + logo.width + 30
-    except OSError:
-        fx = 60
-    ff = _font(34)
-    d.text((fx, H - 105), footer, font=ff, fill=INK)
+    _footer(img, d, footer)
 
     img.save(out_path, "PNG", optimize=True)
     return out_path
@@ -131,15 +145,16 @@ def beer_slide(beer, index, total, out_path, footer="Shop at nabeermarket.com", 
     d = ImageDraw.Draw(img)
 
     # Photo panel
-    top, side, panel_h = 60, 60, 820
+    top, side, panel_h = 60, 60, 780
     mask = Image.new("L", (W - 2 * side, panel_h), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, W - 2 * side - 1, panel_h - 1], radius=28, fill=255)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, W - 2 * side - 1, panel_h - 1], radius=16, fill=255)
     try:
         photo = ImageOps.fit(fetch(beer["image"]), (W - 2 * side, panel_h), centering=(0.5, 0.5))
     except Exception as e:
         print(f"warning: could not load {beer['image']}: {e}")
         photo = Image.new("RGB", (W - 2 * side, panel_h), "white")
     img.paste(photo, (side, top), mask)
+    d.rounded_rectangle([side, top, W - side - 1, top + panel_h - 1], radius=16, outline=INK, width=2)
 
     # Counter chip
     chip = _font(30)
@@ -153,7 +168,7 @@ def beer_slide(beer, index, total, out_path, footer="Shop at nabeermarket.com", 
     size = 58
     while size > 36:
         nf = _font(size)
-        lines = _wrap(d, beer["name"], nf, W - 2 * side)
+        lines = _wrap(d, beer["name"].upper(), nf, W - 2 * side)
         if len(lines) <= 2:
             break
         size -= 4
@@ -161,16 +176,8 @@ def beer_slide(beer, index, total, out_path, footer="Shop at nabeermarket.com", 
         d.text((side, y), ln, font=nf, fill=INK)
         y += size + 10
     meta = ", ".join(beer.get("styles", [])[:2]) or "NA beer"
-    d.text((side, y + 8), meta.upper(), font=_font(30), fill=RED)
+    d.text((side, y + 8), meta.upper(), font=_font(30, "text"), fill=RED)
 
-    # Footer
-    d.rectangle([0, H - 110, W, H], fill="white")
-    try:
-        logo = ImageOps.contain(Image.open(LOGO).convert("RGBA"), (170, 90))
-        img.paste(logo, (side, H - 110 + (110 - logo.height) // 2), logo)
-        fx = side + logo.width + 24
-    except OSError:
-        fx = side
-    d.text((fx, H - 74), footer, font=_font(32), fill=INK)
+    _footer(img, d, footer, side=side)
     img.save(out_path, "PNG", optimize=True)
     return out_path
